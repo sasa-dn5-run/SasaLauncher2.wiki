@@ -1,9 +1,5 @@
 <h1 align="center">SasaLauncher2</h1>
 
-
-[<p align="center"><img src="https://img.shields.io/badge/dynamic/json?color=%23bbff78&label=build&query=%24%5B0%5D.name&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fsasadd-LAB%2FSasaLauncher2%2Ftags&style=for-the-badge" alt="travis">](https://github.com/sasadd-LAB/SasaLauncher2/releases/latest) [<img src="https://img.shields.io/github/downloads/sasadd-LAB/SasaLauncher2/total.svg?style=for-the-badge" alt="downloads">](https://github.com/sasadd-LAB/SasaLauncher2/releases/latest) </p>
-
-
 <p align="center">笹だサーバーに簡単に入るためのマインクラフトランチャーです。</p>
 
 
